@@ -4,8 +4,7 @@ Project [PWA Fire Bundle](https://github.com/mayeedwin/pwafireapp) is an open so
 
 ***
 
-[![PWA Fire Logo](https://github.com/mayeedwin/pwafireapp/blob/master/app/src/images/others/pwafireapp.png)](https://pwafire.org) PWA Fire App
-
+[![PWA Fire Logo](![PWA Fire App](https://github.com/mayeedwin/pwafireapp/blob/master/app/src/images/others/pwafireapp.png))](https://pwafire.org) 
 
 ### [What is PWA Fire App?](https://github.com/mayeedwin/pwafireapp)
 
