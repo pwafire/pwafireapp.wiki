@@ -3,8 +3,7 @@
 Project [PWA Fire Bundle](https://github.com/mayeedwin/pwafireapp) is an open source javascript and json bundle that allows you to convert your existing website into a progressive web app or build one in a few.
 
 ***
-
-[![PWA Fire Logo](![PWA Fire App](https://github.com/mayeedwin/pwafireapp/blob/master/app/src/images/others/pwafireapp.png))](https://pwafire.org) 
+![PWA Fire App](https://github.com/mayeedwin/pwafireapp/blob/master/app/src/images/others/pwafireapp.png)
 
 ### [What is PWA Fire App?](https://github.com/mayeedwin/pwafireapp)
 
